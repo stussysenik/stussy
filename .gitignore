@@ -1,0 +1,17 @@
+.aider*
+*.fasl
+*.lx64fsl
+*.lx32fsl
+*.lisp-temp
+*.dfsl
+*.pfsl
+*.d64fsl
+*.p64fsl
+*.lib
+*.a
+*.so
+*.dylib
+.direnv/
+.env*
+*~
+\#*\#
